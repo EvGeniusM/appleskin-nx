@@ -1,4 +1,4 @@
-# AppleSkin (Horizon native mod)
+# AppleSkin (Horizon Wasm mod)
 
 Shows the saturation that vanilla keeps hidden behind the hunger bar, and what a food item
 will actually restore.
@@ -7,21 +7,19 @@ will actually restore.
   drawn in gold along the top edge of the bar, right to left, the way the hunger icons fill.
 - **Food values in tooltips.** A food item lists `Hunger +N` and `Saturation +N.N`, read from
   the item's own `minecraft:food` component, so modded food works too.
-- Settings are under **Options > Mods > AppleSkin**: the mod on or off, the saturation overlay,
-  and the tooltip lines.
+- **Food in hand.** A pulsing preview on the hunger bar shows the hunger and saturation
+  that eating the food in your main hand would restore.
+- **Options > Mods > AppleSkin** controls the mod, saturation overlay, held-food preview,
+  and tooltip lines.
 
 It reads the game's own numbers. Nothing leaves your computer and nothing is written to the world.
 
-## Install
+## Switch development
 
-Use a launcher that supports native mods (0.2.81 or newer), add this folder on the **Mods** page
-and press Play. The launcher compiles it against the Horizon build you play.
-
-```
-horizon-launcher.exe native-build <path-to-this-folder> --instance <name> --update --trust-native-code
-```
+The Switch branch uses the Wasm sources from the local AppleSkin 0.2.3 package.
+Keep the Horizon SDK in the sibling directory `../sdk` of this repository and run
+`cargo +1.99.1 test --locked --lib`. The mod version comes from `horizon-mod.toml`.
 
 ## Licence
 
-MIT. It follows the original [AppleSkin](https://github.com/squeek502/AppleSkin) by squeek502
-(The Unlicense) without copying its code or artwork; see `NOTICE.md`.
+MIT. See [NOTICE.md](NOTICE.md) for the original AppleSkin artwork credits.

@@ -1,6 +1,6 @@
 # Notices
 
-AppleSkin (Horizon) is an independent native mod for Horizon, written for this project (MIT, see `LICENSE`).
+AppleSkin (Horizon) is an independent WebAssembly mod for Horizon, written for this project (MIT, see `LICENSE`).
 
 - Author: Jorungandr
 - Original mod & artwork: **AppleSkin** by squeek502 and contributors,
